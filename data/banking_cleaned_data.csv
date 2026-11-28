@@ -1,0 +1,280 @@
+transaction_id,customer_id,transaction_date,transaction_time,account_type,transaction_type,transaction_amount,transaction_direction,account_balance,merchant_category,state,credit_score,has_loan,loan_type,emi_amount,transaction_status,channel,kyc_status,is_fraud,transaction_hour,transaction_datetime,transaction_year,transaction_month,loan_data_issue,emi_data_issue,any_data_issue
+TXN000000001,CUST015796,2019-01-01,15:28:00,Current,UPI,1820.17,Debit,609365.31,Salary,Rajasthan,362,0,None,0.0,Success,Web,Verified,0,15,2019-01-01 15:28:00,2019,1,False,False,False
+TXN000000002,CUST000861,2019-01-01,03:00:00,Current,UPI,392.67,Credit,14451.14,Education,Karnataka,745,0,None,0.0,Success,Mobile_App,Verified,0,3,2019-01-01 03:00:00,2019,1,False,False,False
+TXN000000003,CUST076821,2019-01-01,18:03:00,Fixed Deposit,POS,1255.97,Debit,47621.87,Utilities,Punjab,813,0,None,0.0,Failed,Branch,Verified,0,18,2019-01-01 18:03:00,2019,1,False,False,False
+TXN000000004,CUST054887,2019-01-01,08:03:00,Savings,UPI,2580.68,Debit,34467.85,Travel,Karnataka,628,0,None,0.0,Success,ATM,Verified,0,8,2019-01-01 08:03:00,2019,1,False,False,False
+TXN000000005,CUST006266,2019-01-01,14:23:00,Fixed Deposit,UPI,2573.8,Debit,26617.4,Utilities,West Bengal,767,0,None,0.0,Failed,Web,Verified,0,14,2019-01-01 14:23:00,2019,1,False,False,False
+TXN000000006,CUST037195,2019-01-01,01:51:00,Fixed Deposit,Net_Banking,39172.48,Debit,1798.86,Government,Karnataka,640,0,None,0.0,Success,Mobile_App,Pending,0,1,2019-01-01 01:51:00,2019,1,False,False,False
+TXN000000007,CUST044132,2019-01-01,06:27:00,Savings,NEFT,4008.09,Credit,177668.37,Investment,Punjab,361,1,Business,4658.48,Success,Web,Verified,0,6,2019-01-01 06:27:00,2019,1,False,False,False
+TXN000000008,CUST060264,2019-01-01,23:40:00,Current,Net_Banking,17797.85,Debit,17568.23,Healthcare,Punjab,651,0,None,0.0,Success,POS_Terminal,Verified,0,23,2019-01-01 23:40:00,2019,1,False,False,False
+TXN000000009,CUST016024,2019-01-01,20:25:00,Salary,Credit_Card,3284.62,Debit,66973.0,Food & Dining,Tamil Nadu,443,0,None,0.0,Success,Mobile_App,Verified,0,20,2019-01-01 20:25:00,2019,1,False,False,False
+TXN000000010,CUST041091,2019-01-01,22:15:00,Savings,Net_Banking,921.64,Debit,36054.94,Real Estate,Karnataka,330,1,Personal,0.0,Success,Web,Verified,0,22,2019-01-01 22:15:00,2019,1,False,True,True
+TXN000000011,CUST067222,2019-01-01,08:50:00,Salary,Cheque,95223.86,Debit,200239.14,Government,Maharashtra,358,0,None,0.0,Success,POS_Terminal,Verified,0,8,2019-01-01 08:50:00,2019,1,False,False,False
+TXN000000012,CUST064821,2019-01-01,13:52:00,Current,ATM_Withdrawal,1000.0,Debit,32673.88,E-Commerce,Tamil Nadu,500,0,None,0.0,Failed,Mobile_App,Pending,0,13,2019-01-01 13:52:00,2019,1,False,False,False
+TXN000000013,CUST000770,2019-01-01,20:13:00,Current,ATM_Withdrawal,2000.0,Debit,5156.5,Investment,Tamil Nadu,452,1,Personal,5845.85,Success,Web,Verified,0,20,2019-01-01 20:13:00,2019,1,False,False,False
+TXN000000014,CUST059736,2019-01-01,20:17:00,NRI,ATM_Withdrawal,2000.0,Debit,100172.21,E-Commerce,Telangana,843,0,None,0.0,Success,ATM,Verified,0,20,2019-01-01 20:17:00,2019,1,False,False,False
+TXN000000015,CUST062956,2019-01-01,15:31:00,NRI,POS,233.62,Debit,638972.89,Government,Telangana,511,0,None,0.0,Failed,Mobile_App,Verified,0,15,2019-01-01 15:31:00,2019,1,False,False,False
+TXN000000016,CUST064926,2019-01-01,18:11:00,Fixed Deposit,POS,1251.8,Debit,13200.07,Government,Delhi,794,0,None,0.0,Success,Mobile_App,Verified,0,18,2019-01-01 18:11:00,2019,1,False,False,False
+TXN000000017,CUST067970,2019-01-01,10:55:00,Savings,NEFT,60788.4,Credit,119463.69,Government,Punjab,525,0,None,0.0,Success,Branch,Verified,0,10,2019-01-01 10:55:00,2019,1,False,False,False
+TXN000000018,CUST005312,2019-01-01,18:17:00,Savings,IMPS,9570.57,Debit,212350.12,Real Estate,Maharashtra,888,0,None,0.0,Failed,POS_Terminal,Verified,0,18,2019-01-01 18:17:00,2019,1,False,False,False
+TXN000000019,CUST053708,2019-01-01,10:18:00,Savings,POS,412.69,Debit,62943.57,Food & Dining,Telangana,582,0,None,0.0,Success,Mobile_App,Verified,0,10,2019-01-01 10:18:00,2019,1,False,False,False
+TXN000000020,CUST028694,2019-01-01,23:40:00,Current,UPI,968.06,Credit,83450.88,Retail,Maharashtra,614,0,None,0.0,Success,Mobile_App,Verified,0,23,2019-01-01 23:40:00,2019,1,False,False,False
+TXN000000021,CUST071933,2019-01-01,18:37:00,Current,RTGS,24601.6,Debit,25884.35,E-Commerce,UP,890,1,Gold,9645.1,Success,Web,Verified,0,18,2019-01-01 18:37:00,2019,1,False,False,False
+TXN000000022,CUST025659,2019-01-01,05:29:00,Current,RTGS,73416.02,Credit,21042.96,Travel,Rajasthan,862,0,None,0.0,Reversed,Branch,Verified,0,5,2019-01-01 05:29:00,2019,1,False,False,False
+TXN000000023,CUST053223,2019-01-02,16:51:00,Current,NEFT,447.21,Credit,8267.53,Real Estate,Maharashtra,846,0,None,0.0,Success,Branch,Pending,0,16,2019-01-02 16:51:00,2019,1,False,False,False
+TXN000000025,CUST029376,2019-01-02,09:21:00,Current,Auto_Debit,3113.25,Debit,38025.82,Peer Transfer,West Bengal,342,1,Personal,20598.86,Pending,Mobile_App,Verified,0,9,2019-01-02 09:21:00,2019,1,False,False,False
+TXN000000027,CUST035774,2019-01-01,13:24:00,Current,UPI,423.33,Credit,30507.23,Utilities,Delhi,888,1,Home,28151.78,Success,Branch,Verified,0,13,2019-01-01 13:24:00,2019,1,False,False,False
+TXN000000028,CUST067436,2019-01-01,09:26:00,Savings,NEFT,27332.19,Credit,104121.51,Real Estate,Tamil Nadu,310,0,None,0.0,Pending,POS_Terminal,Verified,0,9,2019-01-01 09:26:00,2019,1,False,False,False
+TXN000000029,CUST056887,2019-01-02,10:11:00,Savings,UPI,869.84,Debit,80292.72,Travel,Maharashtra,605,1,Home,11612.74,Success,POS_Terminal,Expired,0,10,2019-01-02 10:11:00,2019,1,False,False,False
+TXN000000030,CUST066804,2019-01-01,22:03:00,Current,Cheque,34102.9,Debit,18189.45,Entertainment,Karnataka,771,1,None,3223.34,Success,Web,Verified,0,22,2019-01-01 22:03:00,2019,1,True,False,True
+TXN000000031,CUST031552,2019-01-01,10:59:00,Savings,UPI,2905.2,Credit,69465.26,Healthcare,Maharashtra,606,0,None,0.0,Success,Mobile_App,Verified,0,10,2019-01-01 10:59:00,2019,1,False,False,False
+TXN000000032,CUST011395,2019-01-01,02:05:00,Savings,IMPS,14334.94,Credit,4468.72,Fuel,Delhi,563,1,Personal,6247.68,Success,Mobile_App,Expired,0,2,2019-01-01 02:05:00,2019,1,False,False,False
+TXN000000033,CUST069093,2019-01-01,12:32:00,Current,Net_Banking,17627.75,Debit,260424.78,Retail,Delhi,888,0,None,0.0,Success,Mobile_App,Expired,0,12,2019-01-01 12:32:00,2019,1,False,False,False
+TXN000000034,CUST003891,2019-01-01,11:49:00,Current,UPI,2524.74,Debit,7313.61,Entertainment,Maharashtra,550,0,None,0.0,Success,ATM,Pending,0,11,2019-01-01 11:49:00,2019,1,False,False,False
+TXN000000035,CUST041607,2019-01-01,00:46:00,Savings,Credit_Card,7539.6,Debit,44818.66,Travel,UP,580,0,None,0.0,Success,Web,Verified,0,0,2019-01-01 00:46:00,2019,1,False,False,False
+TXN000000036,CUST010628,2019-01-01,13:07:00,Savings,Auto_Debit,986.71,Debit,19616.59,Utilities,Tamil Nadu,683,0,None,0.0,Pending,ATM,Expired,0,13,2019-01-01 13:07:00,2019,1,False,False,False
+TXN000000037,CUST008793,2019-01-01,00:02:00,Savings,ATM_Withdrawal,2000.0,Debit,35307.94,Salary,Maharashtra,311,0,None,0.0,Success,Mobile_App,Verified,0,0,2019-01-01 00:02:00,2019,1,False,False,False
+TXN000000038,CUST073970,2019-01-01,02:22:00,Savings,Auto_Debit,1191.69,Debit,10074.84,Retail,Delhi,779,0,None,0.0,Success,Web,Verified,0,2,2019-01-01 02:22:00,2019,1,False,False,False
+TXN000000039,CUST043002,2019-01-01,23:04:00,Current,IMPS,1686.62,Debit,79802.81,Salary,Tamil Nadu,726,1,Home,8546.85,Success,Mobile_App,Expired,0,23,2019-01-01 23:04:00,2019,1,False,False,False
+TXN000000040,CUST076553,2019-01-01,14:24:00,Current,IMPS,16329.45,Debit,24730.19,Retail,Karnataka,347,1,Auto,2124.78,Failed,Mobile_App,Verified,0,14,2019-01-01 14:24:00,2019,1,False,False,False
+TXN000000041,CUST023898,2019-01-01,11:35:00,Savings,Auto_Debit,879.1,Debit,27132.05,Food & Dining,Telangana,799,0,None,0.0,Success,Mobile_App,Verified,0,11,2019-01-01 11:35:00,2019,1,False,False,False
+TXN000000042,CUST068149,2019-01-01,20:07:00,Salary,UPI,634.61,Credit,232027.81,E-Commerce,Gujarat,586,1,Home,2715.08,Reversed,Mobile_App,Verified,0,20,2019-01-01 20:07:00,2019,1,False,False,False
+TXN000000043,CUST023484,2019-01-01,03:02:00,Savings,IMPS,325.38,Debit,15765.64,Insurance,Delhi,745,0,None,0.0,Success,ATM,Pending,0,3,2019-01-01 03:02:00,2019,1,False,False,False
+TXN000000044,CUST048556,2019-01-01,07:00:00,Salary,Auto_Debit,592.49,Debit,17060.23,Fuel,Maharashtra,366,0,None,0.0,Success,ATM,Verified,0,7,2019-01-01 07:00:00,2019,1,False,False,False
+TXN000000045,CUST017160,2019-01-01,03:19:00,Savings,IMPS,5658.7,Debit,91286.26,Peer Transfer,Maharashtra,779,0,None,0.0,Success,Branch,Verified,0,3,2019-01-01 03:19:00,2019,1,False,False,False
+TXN000000046,CUST035921,2019-01-01,13:48:00,Fixed Deposit,IMPS,916.72,Debit,4343.46,Real Estate,Gujarat,835,0,None,0.0,Success,Mobile_App,Verified,0,13,2019-01-01 13:48:00,2019,1,False,False,False
+TXN000000047,CUST067122,2019-01-01,05:47:00,Current,UPI,11453.15,Debit,78636.2,Peer Transfer,Delhi,504,0,None,0.0,Failed,API,Pending,0,5,2019-01-01 05:47:00,2019,1,False,False,False
+TXN000000048,CUST069480,2019-01-01,06:14:00,Current,Cheque,7710.25,Debit,39627.17,E-Commerce,Karnataka,886,0,None,0.0,Success,Mobile_App,Verified,0,6,2019-01-01 06:14:00,2019,1,False,False,False
+TXN000000049,CUST019458,2019-01-01,03:17:00,Savings,Auto_Debit,608.46,Debit,97103.44,Peer Transfer,Rajasthan,491,0,None,0.0,Success,Branch,Verified,0,3,2019-01-01 03:17:00,2019,1,False,False,False
+TXN000000050,CUST066558,2019-01-01,06:57:00,Salary,IMPS,5929.66,Credit,203499.18,Real Estate,Maharashtra,860,0,None,0.0,Success,Branch,Verified,0,6,2019-01-01 06:57:00,2019,1,False,False,False
+TXN000000051,CUST077190,2019-01-01,11:17:00,Savings,Auto_Debit,796.41,Debit,19168.22,Fuel,Telangana,873,0,None,0.0,Success,Web,Verified,0,11,2019-01-01 11:17:00,2019,1,False,False,False
+TXN000000052,CUST078954,2019-01-01,21:29:00,Savings,POS,835.58,Debit,1945.46,Insurance,Karnataka,609,1,Business,4535.87,Failed,Web,Verified,0,21,2019-01-01 21:29:00,2019,1,False,False,False
+TXN000000053,CUST052996,2019-01-01,21:51:00,Salary,UPI,635.81,Credit,52446.1,Real Estate,Telangana,670,0,None,0.0,Success,Branch,Verified,0,21,2019-01-01 21:51:00,2019,1,False,False,False
+TXN000000054,CUST040758,2019-01-01,07:36:00,Savings,IMPS,2132.7,Credit,15382.11,E-Commerce,Punjab,533,0,None,0.0,Success,ATM,Verified,0,7,2019-01-01 07:36:00,2019,1,False,False,False
+TXN000000055,CUST009693,2019-01-01,18:28:00,Salary,RTGS,28438.49,Credit,34822.82,Salary,West Bengal,626,0,None,0.0,Success,Mobile_App,Verified,0,18,2019-01-01 18:28:00,2019,1,False,False,False
+TXN000000056,CUST045759,2019-01-01,12:35:00,NRI,Credit_Card,27986.94,Debit,13297.8,E-Commerce,Maharashtra,711,0,None,0.0,Success,Branch,Verified,0,12,2019-01-01 12:35:00,2019,1,False,False,False
+TXN000000057,CUST072410,2019-01-01,20:54:00,Fixed Deposit,Net_Banking,94702.15,Credit,5712.46,Healthcare,Maharashtra,576,0,None,0.0,Success,Web,Verified,0,20,2019-01-01 20:54:00,2019,1,False,False,False
+TXN000000058,CUST071212,2019-01-01,21:26:00,Savings,NEFT,10198.66,Debit,4934.98,E-Commerce,Delhi,789,0,None,2785.17,Success,Web,Verified,0,21,2019-01-01 21:26:00,2019,1,False,True,True
+TXN000000059,CUST065698,2019-01-01,04:20:00,Savings,Credit_Card,2422.15,Debit,5281.19,Government,Telangana,885,1,Home,0.0,Success,Mobile_App,Verified,0,4,2019-01-01 04:20:00,2019,1,False,True,True
+TXN000000060,CUST037066,2019-01-01,03:43:00,Savings,ATM_Withdrawal,2000.0,Debit,107338.6,Travel,Delhi,757,1,Home,11531.77,Success,Branch,Verified,0,3,2019-01-01 03:43:00,2019,1,False,False,False
+TXN000000061,CUST032607,2019-01-01,09:16:00,Current,POS,362.85,Debit,110569.88,Retail,West Bengal,338,0,None,0.0,Success,Mobile_App,Verified,0,9,2019-01-01 09:16:00,2019,1,False,False,False
+TXN000000062,CUST011535,2019-01-01,09:35:00,Current,POS,285.4,Debit,7763.51,Peer Transfer,Tamil Nadu,456,0,None,0.0,Success,Web,Verified,0,9,2019-01-01 09:35:00,2019,1,False,False,False
+TXN000000063,CUST040398,2019-01-01,12:25:00,Current,Credit_Card,12449.96,Debit,39826.5,Real Estate,Telangana,811,0,None,0.0,Success,API,Verified,0,12,2019-01-01 12:25:00,2019,1,False,False,False
+TXN000000064,CUST001017,2019-01-01,21:49:00,Salary,UPI,1771.33,Debit,6051.15,Real Estate,Gujarat,664,0,None,0.0,Success,Web,Expired,1,21,2019-01-01 21:49:00,2019,1,False,False,False
+TXN000000065,CUST055592,2019-01-01,01:39:00,Salary,UPI,258.38,Credit,54509.96,Healthcare,Tamil Nadu,804,1,Auto,10763.41,Success,POS_Terminal,Verified,0,1,2019-01-01 01:39:00,2019,1,False,False,False
+TXN000000066,CUST023248,2019-01-01,16:53:00,Savings,IMPS,1305.17,Debit,62216.41,Travel,Gujarat,774,0,None,0.0,Success,Branch,Expired,0,16,2019-01-01 16:53:00,2019,1,False,False,False
+TXN000000067,CUST024301,2019-01-01,00:10:00,Salary,UPI,1840.52,Credit,96536.64,Utilities,Gujarat,642,1,Auto,7614.1,Success,Mobile_App,Verified,0,0,2019-01-01 00:10:00,2019,1,False,False,False
+TXN000000069,CUST018072,2019-01-02,04:57:00,Current,IMPS,2948.96,Debit,87383.32,Retail,Tamil Nadu,825,0,None,0.0,Success,Web,Verified,0,4,2019-01-02 04:57:00,2019,1,False,False,False
+TXN000000073,CUST035196,2019-01-02,00:21:00,Fixed Deposit,POS,36.75,Debit,43016.28,Government,Karnataka,705,1,Home,7809.27,Pending,ATM,Verified,0,0,2019-01-02 00:21:00,2019,1,False,False,False
+TXN000000074,CUST004001,2019-01-02,19:30:00,Savings,NEFT,10277.45,Debit,7612.66,Real Estate,Punjab,764,1,Gold,26454.16,Success,ATM,Verified,0,19,2019-01-02 19:30:00,2019,1,False,False,False
+TXN000000075,CUST070589,2019-01-02,06:46:00,Savings,UPI,2595.66,Credit,18022.98,Government,Gujarat,768,0,None,0.0,Success,Mobile_App,Verified,0,6,2019-01-02 06:46:00,2019,1,False,False,False
+TXN000000076,CUST038305,2019-01-02,13:03:00,Salary,Net_Banking,14680.79,Credit,28752.78,Food & Dining,UP,708,0,None,0.0,Success,Mobile_App,Verified,0,13,2019-01-02 13:03:00,2019,1,False,False,False
+TXN000000077,CUST069450,2019-01-02,06:30:00,Savings,POS,3973.06,Debit,54480.23,Retail,Karnataka,747,0,None,0.0,Success,Mobile_App,Verified,0,6,2019-01-02 06:30:00,2019,1,False,False,False
+TXN000000079,CUST002569,2019-01-02,21:16:00,Savings,UPI,394.07,Debit,237090.05,Healthcare,Tamil Nadu,394,1,Personal,18268.89,Success,POS_Terminal,Verified,0,21,2019-01-02 21:16:00,2019,1,False,False,False
+TXN000000080,CUST062593,2019-01-02,01:40:00,Salary,Auto_Debit,10828.67,Debit,189835.34,Entertainment,Rajasthan,610,1,Business,3996.4,Success,Mobile_App,Verified,0,1,2019-01-02 01:40:00,2019,1,False,False,False
+TXN000000081,CUST067564,2019-01-02,14:44:00,Savings,UPI,762.64,Credit,117545.19,Real Estate,Tamil Nadu,341,0,None,0.0,Success,Web,Expired,0,14,2019-01-02 14:44:00,2019,1,False,False,False
+TXN000000082,CUST002696,2019-01-01,06:49:00,Savings,Credit_Card,17575.75,Debit,31257.04,Real Estate,UP,863,0,None,0.0,Success,API,Verified,0,6,2019-01-01 06:49:00,2019,1,False,False,False
+TXN000000083,CUST048191,2019-01-01,14:19:00,Salary,UPI,305.0,Debit,11266.01,E-Commerce,Delhi,790,0,None,0.0,Success,Mobile_App,Verified,0,14,2019-01-01 14:19:00,2019,1,False,False,False
+TXN000000084,CUST005259,2019-01-01,01:05:00,Savings,NEFT,19942.07,Credit,17874.12,Salary,Karnataka,588,0,None,0.0,Success,Web,Verified,0,1,2019-01-01 01:05:00,2019,1,False,False,False
+TXN000000085,CUST039505,2019-01-01,12:04:00,Salary,UPI,1019.26,Debit,14040.93,Utilities,Rajasthan,739,1,Education,3200.66,Success,Web,Verified,0,12,2019-01-01 12:04:00,2019,1,False,False,False
+TXN000000086,CUST033160,2019-01-01,09:22:00,Savings,ATM_Withdrawal,3000.0,Debit,68752.8,Travel,Gujarat,890,1,Personal,5704.5,Failed,Web,Verified,0,9,2019-01-01 09:22:00,2019,1,False,False,False
+TXN000000087,CUST013987,2019-01-01,21:44:00,Savings,IMPS,136.77,Debit,5941.4,Food & Dining,Maharashtra,465,1,Gold,6333.81,Success,Mobile_App,Expired,0,21,2019-01-01 21:44:00,2019,1,False,False,False
+TXN000000088,CUST061859,2019-01-01,21:44:00,Current,Cheque,12164.63,Debit,9120.3,Food & Dining,Gujarat,521,0,None,0.0,Success,Web,Verified,0,21,2019-01-01 21:44:00,2019,1,False,False,False
+TXN000000089,CUST012667,2019-01-01,06:40:00,Fixed Deposit,UPI,7945.43,Credit,99603.61,Utilities,Delhi,544,0,None,0.0,Success,Web,Verified,0,6,2019-01-01 06:40:00,2019,1,False,False,False
+TXN000000090,CUST038661,2019-01-01,09:11:00,Salary,IMPS,247262.62,Debit,49626.3,Investment,Gujarat,413,0,None,0.0,Pending,Web,Verified,0,9,2019-01-01 09:11:00,2019,1,False,False,False
+TXN000000091,CUST003562,2019-01-01,11:19:00,Current,UPI,46.08,Credit,446739.09,Insurance,Maharashtra,361,1,Personal,3056.72,Success,Mobile_App,Verified,0,11,2019-01-01 11:19:00,2019,1,False,False,False
+TXN000000092,CUST026855,2019-01-01,05:24:00,Salary,RTGS,217578.55,Credit,16619.09,Utilities,UP,782,0,None,0.0,Success,Mobile_App,Verified,0,5,2019-01-01 05:24:00,2019,1,False,False,False
+TXN000000093,CUST064506,2019-01-01,17:10:00,Savings,Credit_Card,583.28,Debit,15569.75,Peer Transfer,Gujarat,425,0,None,0.0,Success,POS_Terminal,Verified,0,17,2019-01-01 17:10:00,2019,1,False,False,False
+TXN000000094,CUST052252,2019-01-01,23:51:00,Current,ATM_Withdrawal,3000.0,Debit,66073.13,E-Commerce,Punjab,469,0,None,0.0,Success,POS_Terminal,Verified,0,23,2019-01-01 23:51:00,2019,1,False,False,False
+TXN000000095,CUST022663,2019-01-01,21:02:00,Salary,NEFT,5669.19,Credit,7995.24,Travel,Maharashtra,386,0,None,0.0,Success,Branch,Verified,0,21,2019-01-01 21:02:00,2019,1,False,False,False
+TXN000000096,CUST008393,2019-01-01,00:45:00,Savings,UPI,2088.97,Debit,89877.58,Salary,Telangana,326,0,None,0.0,Success,Web,Verified,0,0,2019-01-01 00:45:00,2019,1,False,False,False
+TXN000000097,CUST030536,2019-01-01,19:08:00,Savings,IMPS,6391.24,Debit,26285.48,Fuel,West Bengal,615,0,None,0.0,Success,Branch,Verified,0,19,2019-01-01 19:08:00,2019,1,False,False,False
+TXN000000098,CUST078604,2019-01-01,09:56:00,Current,Credit_Card,9163.33,Debit,34863.37,Food & Dining,Gujarat,368,0,None,3194.31,Success,Web,Verified,0,9,2019-01-01 09:56:00,2019,1,False,True,True
+TXN000000099,CUST052257,2019-01-01,11:13:00,Salary,UPI,401.06,Credit,127854.15,Salary,Gujarat,316,0,None,0.0,Success,Mobile_App,Expired,0,11,2019-01-01 11:13:00,2019,1,False,False,False
+TXN000000100,CUST035223,2019-01-01,02:00:00,Savings,IMPS,7861.91,Debit,77729.98,Salary,West Bengal,678,0,None,0.0,Success,Mobile_App,Verified,0,2,2019-01-01 02:00:00,2019,1,False,False,False
+TXN000000101,CUST077374,2019-01-01,19:41:00,Savings,ATM_Withdrawal,5000.0,Debit,2372.54,Investment,Karnataka,672,1,Home,1968.47,Success,Mobile_App,Verified,0,19,2019-01-01 19:41:00,2019,1,False,False,False
+TXN000000102,CUST079576,2019-01-01,23:12:00,Salary,Net_Banking,34938.36,Credit,15334.72,Retail,Maharashtra,858,0,None,0.0,Success,Web,Pending,0,23,2019-01-01 23:12:00,2019,1,False,False,False
+TXN000000103,CUST063336,2019-01-01,16:59:00,Salary,NEFT,76854.15,Credit,46306.28,Utilities,Gujarat,397,1,Auto,3352.36,Success,Mobile_App,Pending,0,16,2019-01-01 16:59:00,2019,1,False,False,False
+TXN000000104,CUST010966,2019-01-01,06:50:00,Savings,UPI,2411.42,Debit,10402.6,Food & Dining,Tamil Nadu,881,1,Business,11762.55,Success,Web,Verified,0,6,2019-01-01 06:50:00,2019,1,False,False,False
+TXN000000105,CUST024539,2019-01-01,21:58:00,Savings,Net_Banking,18137.56,Credit,32417.86,Education,Tamil Nadu,799,0,None,0.0,Success,Web,Verified,0,21,2019-01-01 21:58:00,2019,1,False,False,False
+TXN000000106,CUST070593,2019-01-01,08:22:00,Savings,UPI,1904.2,Credit,17955.73,Government,West Bengal,870,1,Auto,3609.19,Success,POS_Terminal,Verified,0,8,2019-01-01 08:22:00,2019,1,False,False,False
+TXN000000107,CUST008111,2019-01-01,12:23:00,Savings,IMPS,244.75,Debit,112815.44,Travel,Maharashtra,842,0,None,0.0,Success,POS_Terminal,Verified,0,12,2019-01-01 12:23:00,2019,1,False,False,False
+TXN000000108,CUST079310,2019-01-01,06:33:00,Current,NEFT,19697.37,Debit,36330.95,E-Commerce,Gujarat,336,0,None,0.0,Success,API,Pending,0,6,2019-01-01 06:33:00,2019,1,False,False,False
+TXN000000109,CUST027267,2019-01-01,11:16:00,Savings,Auto_Debit,2801.32,Debit,20837.81,Investment,Karnataka,627,1,Personal,14314.25,Success,POS_Terminal,Verified,0,11,2019-01-01 11:16:00,2019,1,False,False,False
+TXN000000110,CUST052993,2019-01-01,14:02:00,Current,Credit_Card,834.03,Debit,66941.13,E-Commerce,West Bengal,841,1,None,6982.45,Success,ATM,Verified,0,14,2019-01-01 14:02:00,2019,1,True,False,True
+TXN000000111,CUST006911,2019-01-01,16:07:00,NRI,UPI,880.76,Debit,6765.73,Real Estate,Karnataka,647,0,None,0.0,Success,Mobile_App,Verified,0,16,2019-01-01 16:07:00,2019,1,False,False,False
+TXN000000112,CUST000207,2019-01-01,18:43:00,Current,POS,1268.09,Debit,150872.6,Peer Transfer,Telangana,385,0,None,0.0,Failed,Mobile_App,Verified,0,18,2019-01-01 18:43:00,2019,1,False,False,False
+TXN000000113,CUST023420,2019-01-01,11:51:00,Savings,Net_Banking,42536.41,Debit,36848.79,Insurance,Telangana,407,0,None,0.0,Success,Mobile_App,Verified,0,11,2019-01-01 11:51:00,2019,1,False,False,False
+TXN000000114,CUST050637,2019-01-01,05:41:00,Savings,ATM_Withdrawal,2000.0,Debit,8383.58,Healthcare,Gujarat,611,1,Education,6068.76,Success,Web,Verified,0,5,2019-01-01 05:41:00,2019,1,False,False,False
+TXN000000115,CUST050016,2019-01-01,04:11:00,Savings,Auto_Debit,6291.16,Debit,4126.13,Fuel,Tamil Nadu,616,1,Business,17411.25,Success,Mobile_App,Verified,0,4,2019-01-01 04:11:00,2019,1,False,False,False
+TXN000000116,CUST054269,2019-01-01,07:45:00,NRI,UPI,700.83,Credit,25388.65,Retail,Karnataka,638,0,None,0.0,Success,Mobile_App,Verified,0,7,2019-01-01 07:45:00,2019,1,False,False,False
+TXN000000117,CUST018142,2019-01-01,21:29:00,Salary,ATM_Withdrawal,2000.0,Debit,38842.91,Education,Telangana,301,1,Home,872.82,Success,POS_Terminal,Verified,0,21,2019-01-01 21:29:00,2019,1,False,False,False
+TXN000000118,CUST071911,2019-01-01,01:07:00,NRI,Auto_Debit,6421.18,Debit,14506.01,Investment,Punjab,340,1,Auto,8196.08,Success,Mobile_App,Verified,0,1,2019-01-01 01:07:00,2019,1,False,False,False
+TXN000000119,CUST056045,2019-01-01,22:24:00,Savings,ATM_Withdrawal,1000.0,Debit,74251.77,E-Commerce,Rajasthan,665,0,None,0.0,Success,Branch,Verified,0,22,2019-01-01 22:24:00,2019,1,False,False,False
+TXN000000120,CUST067215,2019-01-01,13:25:00,NRI,POS,929.72,Debit,611136.59,Healthcare,Karnataka,796,1,Business,4720.51,Success,POS_Terminal,Verified,0,13,2019-01-01 13:25:00,2019,1,False,False,False
+TXN000000121,CUST033828,2019-01-01,05:41:00,Savings,Net_Banking,12742.45,Credit,63780.18,Retail,Delhi,810,1,Education,7227.31,Success,Mobile_App,Expired,0,5,2019-01-01 05:41:00,2019,1,False,False,False
+TXN000000122,CUST055821,2019-01-01,05:37:00,Current,Cheque,78186.7,Debit,11124.61,Retail,Punjab,558,1,Personal,6947.01,Success,Mobile_App,Verified,0,5,2019-01-01 05:37:00,2019,1,False,False,False
+TXN000000123,CUST062624,2019-01-01,13:20:00,Fixed Deposit,Auto_Debit,461.39,Debit,18498.25,Peer Transfer,Tamil Nadu,570,0,None,0.0,Success,Mobile_App,Verified,0,13,2019-01-01 13:20:00,2019,1,False,False,False
+TXN000000125,CUST075451,2019-01-02,06:01:00,Savings,UPI,3901.46,Credit,63904.16,Salary,Gujarat,598,0,None,0.0,Success,Web,Verified,0,6,2019-01-02 06:01:00,2019,1,False,False,False
+TXN000000127,CUST039955,2019-01-02,19:58:00,Savings,UPI,2487.39,Credit,54209.44,Retail,Karnataka,883,0,None,0.0,Success,Mobile_App,Verified,0,19,2019-01-02 19:58:00,2019,1,False,False,False
+TXN000000128,CUST042558,2019-01-02,00:45:00,Current,NEFT,17452.89,Debit,75580.95,Real Estate,Maharashtra,423,1,Gold,3857.17,Success,API,Verified,0,0,2019-01-02 00:45:00,2019,1,False,False,False
+TXN000000129,CUST049081,2019-01-02,09:10:00,Current,POS,5726.82,Debit,8979.56,Peer Transfer,West Bengal,693,0,None,0.0,Success,Web,Verified,0,9,2019-01-02 09:10:00,2019,1,False,False,False
+TXN000000130,CUST002694,2019-01-02,21:38:00,Savings,UPI,1194.24,Debit,13939.42,Salary,West Bengal,462,0,None,0.0,Success,ATM,Verified,0,21,2019-01-02 21:38:00,2019,1,False,False,False
+TXN000000131,CUST069164,2019-01-01,21:09:00,Savings,UPI,2842.65,Credit,129100.96,Food & Dining,Telangana,854,1,Home,4631.08,Success,Web,Verified,0,21,2019-01-01 21:09:00,2019,1,False,False,False
+TXN000000132,CUST025940,2019-01-01,12:32:00,Salary,ATM_Withdrawal,1000.0,Debit,67858.38,E-Commerce,Karnataka,478,0,None,0.0,Success,Web,Verified,0,12,2019-01-01 12:32:00,2019,1,False,False,False
+TXN000000133,CUST048926,2019-01-01,19:09:00,Savings,ATM_Withdrawal,3000.0,Debit,18416.96,Travel,UP,775,1,Home,14322.44,Success,Mobile_App,Verified,0,19,2019-01-01 19:09:00,2019,1,False,False,False
+TXN000000134,CUST042942,2019-01-02,10:14:00,Current,Net_Banking,6432.4,Credit,8605.22,E-Commerce,Karnataka,521,0,None,0.0,Success,POS_Terminal,Verified,0,10,2019-01-02 10:14:00,2019,1,False,False,False
+TXN000000135,CUST021835,2019-01-01,08:37:00,Savings,RTGS,203312.39,Credit,219965.13,Healthcare,Maharashtra,509,0,None,0.0,Success,POS_Terminal,Verified,0,8,2019-01-01 08:37:00,2019,1,False,False,False
+TXN000000136,CUST018048,2019-01-01,05:15:00,Savings,RTGS,262580.08,Credit,57178.06,Retail,Tamil Nadu,655,1,Home,4063.77,Success,Mobile_App,Verified,0,5,2019-01-01 05:15:00,2019,1,False,False,False
+TXN000000137,CUST026106,2019-01-01,23:23:00,Savings,RTGS,448803.82,Credit,33313.5,E-Commerce,Gujarat,720,0,None,0.0,Success,ATM,Verified,0,23,2019-01-01 23:23:00,2019,1,False,False,False
+TXN000000138,CUST075767,2019-01-01,11:48:00,Salary,Cheque,5346.05,Debit,169410.63,Retail,Tamil Nadu,731,1,Home,2710.76,Success,Web,Verified,0,11,2019-01-01 11:48:00,2019,1,False,False,False
+TXN000000139,CUST015708,2019-01-02,15:36:00,Savings,UPI,450.16,Credit,286396.26,Education,Rajasthan,715,1,Home,3333.18,Failed,Branch,Expired,0,15,2019-01-02 15:36:00,2019,1,False,False,False
+TXN000000140,CUST032308,2019-01-02,06:52:00,Fixed Deposit,IMPS,5567.66,Credit,32787.75,E-Commerce,Karnataka,796,0,None,0.0,Success,Mobile_App,Verified,0,6,2019-01-02 06:52:00,2019,1,False,False,False
+TXN000000141,CUST044263,2019-01-02,23:28:00,NRI,UPI,6474.11,Debit,89469.65,Real Estate,Maharashtra,885,0,None,0.0,Success,Mobile_App,Verified,0,23,2019-01-02 23:28:00,2019,1,False,False,False
+TXN000000142,CUST023777,2019-01-02,01:08:00,Salary,UPI,2678.39,Credit,33758.16,Travel,Rajasthan,588,1,Personal,6344.31,Success,Web,Verified,0,1,2019-01-02 01:08:00,2019,1,False,False,False
+TXN000000143,CUST005487,2019-01-02,06:04:00,NRI,IMPS,12166.71,Credit,31847.14,Insurance,West Bengal,607,1,Personal,5119.45,Success,Web,Verified,0,6,2019-01-02 06:04:00,2019,1,False,False,False
+TXN000000144,CUST008336,2019-01-02,17:27:00,Current,RTGS,136837.26,Credit,25489.54,E-Commerce,Telangana,441,0,None,0.0,Success,POS_Terminal,Verified,0,17,2019-01-02 17:27:00,2019,1,False,False,False
+TXN000000145,CUST011131,2019-01-02,20:15:00,Savings,NEFT,57579.98,Debit,41466.78,Peer Transfer,UP,468,0,None,0.0,Success,Mobile_App,Pending,0,20,2019-01-02 20:15:00,2019,1,False,False,False
+TXN000000147,CUST055017,2019-01-01,09:26:00,Current,UPI,2967.94,Credit,372570.68,E-Commerce,Delhi,364,1,Personal,6502.05,Success,API,Verified,0,9,2019-01-01 09:26:00,2019,1,False,False,False
+TXN000000148,CUST009475,2019-01-01,21:10:00,Salary,Credit_Card,690.75,Debit,8287.87,Investment,Telangana,838,0,None,0.0,Success,ATM,Verified,0,21,2019-01-01 21:10:00,2019,1,False,False,False
+TXN000000149,CUST058054,2019-01-01,13:22:00,Current,ATM_Withdrawal,2000.0,Debit,607787.26,Government,Maharashtra,589,0,None,0.0,Success,POS_Terminal,Verified,0,13,2019-01-01 13:22:00,2019,1,False,False,False
+TXN000000150,CUST021960,2019-01-01,23:18:00,Salary,POS,1967.05,Debit,43497.5,Healthcare,Tamil Nadu,432,1,None,4558.2,Success,Web,Verified,0,23,2019-01-01 23:18:00,2019,1,True,False,True
+TXN000000151,CUST005531,2019-01-01,08:56:00,NRI,IMPS,32787.02,Credit,161252.14,Utilities,West Bengal,401,1,Personal,2717.18,Success,Mobile_App,Verified,0,8,2019-01-01 08:56:00,2019,1,False,False,False
+TXN000000152,CUST003749,2019-01-01,16:42:00,Salary,Net_Banking,1018.32,Credit,14251.26,Utilities,Maharashtra,789,1,Education,4076.68,Success,Branch,Expired,0,16,2019-01-01 16:42:00,2019,1,False,False,False
+TXN000000153,CUST013546,2019-01-01,19:05:00,Current,UPI,173.72,Debit,304114.73,Entertainment,UP,542,0,None,0.0,Success,ATM,Verified,0,19,2019-01-01 19:05:00,2019,1,False,False,False
+TXN000000154,CUST066200,2019-01-01,00:46:00,Salary,Cheque,62462.68,Debit,16525.93,Retail,Rajasthan,703,0,None,0.0,Success,Mobile_App,Verified,0,0,2019-01-01 00:46:00,2019,1,False,False,False
+TXN000000155,CUST034767,2019-01-01,03:35:00,Current,UPI,121.14,Debit,33391.79,Food & Dining,Maharashtra,408,0,None,0.0,Success,Web,Verified,0,3,2019-01-01 03:35:00,2019,1,False,False,False
+TXN000000156,CUST073531,2019-01-01,02:06:00,Salary,UPI,302.39,Debit,20281.74,Peer Transfer,Rajasthan,454,0,None,0.0,Reversed,API,Verified,0,2,2019-01-01 02:06:00,2019,1,False,False,False
+TXN000000157,CUST061088,2019-01-01,06:06:00,Current,Cheque,100496.17,Debit,17160.57,Retail,Maharashtra,807,0,None,0.0,Success,Web,Verified,0,6,2019-01-01 06:06:00,2019,1,False,False,False
+TXN000000158,CUST068841,2019-01-01,03:57:00,Savings,UPI,189.52,Debit,62679.03,Food & Dining,Maharashtra,817,0,None,0.0,Success,ATM,Verified,0,3,2019-01-01 03:57:00,2019,1,False,False,False
+TXN000000159,CUST054385,2019-01-01,20:20:00,Current,ATM_Withdrawal,500.0,Debit,105113.39,E-Commerce,Delhi,334,0,None,0.0,Success,POS_Terminal,Verified,0,20,2019-01-01 20:20:00,2019,1,False,False,False
+TXN000000160,CUST051006,2019-01-01,15:43:00,Current,IMPS,2451.3,Debit,38074.18,Travel,Delhi,509,0,None,0.0,Reversed,Web,Verified,0,15,2019-01-01 15:43:00,2019,1,False,False,False
+TXN000000161,CUST046577,2019-01-01,20:55:00,Fixed Deposit,ATM_Withdrawal,3000.0,Debit,17094.68,Real Estate,Gujarat,832,0,None,0.0,Success,POS_Terminal,Verified,0,20,2019-01-01 20:55:00,2019,1,False,False,False
+TXN000000162,CUST039354,2019-01-01,13:09:00,Current,IMPS,7249.37,Debit,86335.79,Food & Dining,Telangana,623,1,Auto,6218.52,Success,POS_Terminal,Verified,0,13,2019-01-01 13:09:00,2019,1,False,False,False
+TXN000000163,CUST062004,2019-01-01,09:42:00,Savings,Credit_Card,6381.84,Debit,10745.15,E-Commerce,Maharashtra,443,0,None,0.0,Success,Web,Pending,0,9,2019-01-01 09:42:00,2019,1,False,False,False
+TXN000000164,CUST052734,2019-01-01,21:20:00,NRI,ATM_Withdrawal,10000.0,Debit,3705.56,Real Estate,Delhi,825,0,None,0.0,Success,Mobile_App,Verified,0,21,2019-01-01 21:20:00,2019,1,False,False,False
+TXN000000165,CUST065319,2019-01-01,09:28:00,Savings,NEFT,35444.34,Debit,304595.5,Utilities,Karnataka,563,0,None,0.0,Success,Web,Verified,0,9,2019-01-01 09:28:00,2019,1,False,False,False
+TXN000000166,CUST023665,2019-01-01,21:06:00,Savings,UPI,1525.89,Credit,472575.56,Food & Dining,Delhi,641,0,None,0.0,Success,Web,Verified,0,21,2019-01-01 21:06:00,2019,1,False,False,False
+TXN000000167,CUST067173,2019-01-01,02:20:00,Savings,POS,1431.82,Debit,26524.11,Travel,UP,815,0,None,0.0,Success,Branch,Verified,0,2,2019-01-01 02:20:00,2019,1,False,False,False
+TXN000000168,CUST026737,2019-01-01,16:28:00,NRI,IMPS,35552.32,Debit,15848.29,E-Commerce,Gujarat,573,1,Business,12948.05,Success,Web,Pending,0,16,2019-01-01 16:28:00,2019,1,False,False,False
+TXN000000169,CUST000855,2019-01-01,20:12:00,Savings,IMPS,609.3,Credit,29310.52,Healthcare,UP,859,0,None,0.0,Success,Web,Expired,0,20,2019-01-01 20:12:00,2019,1,False,False,False
+TXN000000170,CUST038624,2019-01-01,18:01:00,Current,NEFT,3184.44,Debit,82034.33,Healthcare,Maharashtra,500,0,None,0.0,Success,Mobile_App,Verified,0,18,2019-01-01 18:01:00,2019,1,False,False,False
+TXN000000171,CUST007393,2019-01-01,17:12:00,Savings,Net_Banking,7622.13,Credit,103920.38,Retail,Maharashtra,490,0,None,0.0,Success,Mobile_App,Verified,0,17,2019-01-01 17:12:00,2019,1,False,False,False
+TXN000000172,CUST055681,2019-01-01,03:55:00,Savings,UPI,800.3,Debit,10076.07,Entertainment,Telangana,457,0,None,0.0,Success,Mobile_App,Pending,0,3,2019-01-01 03:55:00,2019,1,False,False,False
+TXN000000173,CUST046718,2019-01-01,22:00:00,Savings,UPI,99.72,Credit,26605.58,Retail,Delhi,691,0,None,0.0,Success,Mobile_App,Verified,0,22,2019-01-01 22:00:00,2019,1,False,False,False
+TXN000000174,CUST050860,2019-01-01,19:09:00,NRI,UPI,721.47,Credit,10512.13,Travel,Karnataka,398,0,None,0.0,Success,POS_Terminal,Verified,0,19,2019-01-01 19:09:00,2019,1,False,False,False
+TXN000000175,CUST026310,2019-01-01,16:24:00,Savings,Cheque,538205.53,Debit,41032.56,Healthcare,Karnataka,632,1,Auto,2507.05,Success,Mobile_App,Verified,0,16,2019-01-01 16:24:00,2019,1,False,False,False
+TXN000000176,CUST063735,2019-01-01,03:32:00,Savings,RTGS,59742.33,Debit,158847.27,Insurance,Punjab,343,0,None,0.0,Success,Web,Verified,0,3,2019-01-01 03:32:00,2019,1,False,False,False
+TXN000000177,CUST070468,2019-01-01,08:42:00,Current,NEFT,21206.42,Credit,25076.39,Government,Delhi,797,1,Education,3155.78,Success,ATM,Verified,0,8,2019-01-01 08:42:00,2019,1,False,False,False
+TXN000000178,CUST052663,2019-01-01,14:11:00,Fixed Deposit,UPI,2029.75,Credit,124817.8,Travel,Delhi,436,1,Personal,2530.62,Success,POS_Terminal,Verified,0,14,2019-01-01 14:11:00,2019,1,False,False,False
+TXN000000179,CUST012689,2019-01-01,15:00:00,Salary,UPI,264.28,Debit,8280.41,Peer Transfer,Maharashtra,302,1,Personal,12604.72,Success,Mobile_App,Expired,0,15,2019-01-01 15:00:00,2019,1,False,False,False
+TXN000000180,CUST025343,2019-01-01,02:27:00,Current,NEFT,309869.01,Credit,68487.8,Education,Gujarat,803,0,None,0.0,Success,Mobile_App,Verified,0,2,2019-01-01 02:27:00,2019,1,False,False,False
+TXN000000181,CUST037158,2019-01-01,14:10:00,Current,NEFT,276898.32,Credit,51711.11,Peer Transfer,UP,692,0,None,0.0,Success,Web,Verified,0,14,2019-01-01 14:10:00,2019,1,False,False,False
+TXN000000182,CUST067864,2019-01-01,05:18:00,Salary,Auto_Debit,4942.54,Debit,438882.66,Government,Tamil Nadu,682,0,None,0.0,Success,Web,Verified,0,5,2019-01-01 05:18:00,2019,1,False,False,False
+TXN000000183,CUST052084,2019-01-01,02:48:00,Salary,RTGS,270421.3,Credit,54631.47,Food & Dining,Delhi,454,1,Business,4224.72,Success,Mobile_App,Verified,0,2,2019-01-01 02:48:00,2019,1,False,False,False
+TXN000000184,CUST065734,2019-01-01,11:02:00,Savings,POS,421.02,Debit,4246.64,Retail,Tamil Nadu,355,0,None,0.0,Failed,API,Verified,0,11,2019-01-01 11:02:00,2019,1,False,False,False
+TXN000000185,CUST034699,2019-01-01,10:26:00,NRI,Net_Banking,17877.04,Credit,21903.96,Utilities,Delhi,530,1,Gold,2867.1,Reversed,Web,Verified,0,10,2019-01-01 10:26:00,2019,1,False,False,False
+TXN000000186,CUST022672,2019-01-01,20:05:00,Salary,POS,424.75,Debit,11005.85,Real Estate,Gujarat,391,1,Education,2902.58,Success,ATM,Verified,0,20,2019-01-01 20:05:00,2019,1,False,False,False
+TXN000000187,CUST025185,2019-01-01,04:51:00,Savings,Cheque,4248.84,Debit,20503.68,Peer Transfer,Karnataka,720,0,None,0.0,Success,Web,Verified,0,4,2019-01-01 04:51:00,2019,1,False,False,False
+TXN000000188,CUST042108,2019-01-01,11:17:00,Fixed Deposit,Cheque,8739.71,Debit,4217.39,Peer Transfer,Tamil Nadu,513,0,None,0.0,Success,Web,Verified,0,11,2019-01-01 11:17:00,2019,1,False,False,False
+TXN000000189,CUST051664,2019-01-01,06:59:00,Current,NEFT,55435.9,Debit,241639.75,Investment,Maharashtra,532,1,Personal,2108.47,Success,Mobile_App,Verified,0,6,2019-01-01 06:59:00,2019,1,False,False,False
+TXN000000190,CUST015709,2019-01-01,17:52:00,Current,RTGS,169064.83,Debit,11483.19,Travel,Maharashtra,495,1,Business,10862.11,Success,Web,Verified,0,17,2019-01-01 17:52:00,2019,1,False,False,False
+TXN000000191,CUST049812,2019-01-01,22:41:00,Current,IMPS,891.71,Debit,114166.15,E-Commerce,Tamil Nadu,894,0,None,0.0,Success,Mobile_App,Pending,0,22,2019-01-01 22:41:00,2019,1,False,False,False
+TXN000000192,CUST002812,2019-01-01,18:35:00,NRI,POS,1894.11,Debit,146451.36,Retail,Maharashtra,812,0,None,0.0,Success,Web,Verified,0,18,2019-01-01 18:35:00,2019,1,False,False,False
+TXN000000193,CUST056251,2019-01-01,20:58:00,Savings,Cheque,73384.27,Debit,39528.07,Healthcare,UP,750,0,None,0.0,Success,Web,Verified,0,20,2019-01-01 20:58:00,2019,1,False,False,False
+TXN000000194,CUST072083,2019-01-01,01:07:00,Current,POS,12881.22,Debit,18023.98,Real Estate,Maharashtra,441,1,None,10510.49,Success,Mobile_App,Pending,0,1,2019-01-01 01:07:00,2019,1,True,False,True
+TXN000000195,CUST034755,2019-01-01,14:14:00,Salary,UPI,137.86,Debit,10696.64,Investment,Karnataka,612,0,None,0.0,Success,Web,Pending,0,14,2019-01-01 14:14:00,2019,1,False,False,False
+TXN000000196,CUST011412,2019-01-01,21:53:00,Current,NEFT,29022.49,Debit,124801.5,Entertainment,Tamil Nadu,671,1,Personal,3424.82,Success,Web,Verified,0,21,2019-01-01 21:53:00,2019,1,False,False,False
+TXN000000197,CUST002912,2019-01-01,14:56:00,Savings,UPI,156.71,Credit,2874.01,Entertainment,Maharashtra,632,0,None,0.0,Success,ATM,Verified,0,14,2019-01-01 14:56:00,2019,1,False,False,False
+TXN000000198,CUST067271,2019-01-01,16:19:00,Salary,ATM_Withdrawal,3000.0,Debit,7816.08,Government,Delhi,660,0,None,0.0,Success,POS_Terminal,Verified,0,16,2019-01-01 16:19:00,2019,1,False,False,False
+TXN000000199,CUST008681,2019-01-01,23:40:00,Savings,ATM_Withdrawal,1000.0,Debit,2127823.51,Travel,Telangana,731,0,None,0.0,Success,Web,Verified,0,23,2019-01-01 23:40:00,2019,1,False,False,False
+TXN000000201,CUST011112,2019-01-01,06:45:00,Savings,POS,431.21,Debit,28278.9,Education,Rajasthan,472,1,Auto,4273.27,Success,POS_Terminal,Verified,0,6,2019-01-01 06:45:00,2019,1,False,False,False
+TXN000000202,CUST037505,2019-01-01,10:58:00,Salary,UPI,2270.92,Credit,19863.0,Travel,Delhi,476,0,None,0.0,Success,Mobile_App,Verified,0,10,2019-01-01 10:58:00,2019,1,False,False,False
+TXN000000203,CUST001803,2019-01-01,14:52:00,Salary,NEFT,193666.02,Debit,128393.07,Salary,Delhi,405,0,None,0.0,Success,Web,Verified,0,14,2019-01-01 14:52:00,2019,1,False,False,False
+TXN000000204,CUST008156,2019-01-01,07:03:00,Savings,ATM_Withdrawal,2000.0,Debit,28075.66,E-Commerce,Karnataka,469,1,Gold,14404.05,Success,POS_Terminal,Verified,0,7,2019-01-01 07:03:00,2019,1,False,False,False
+TXN000000205,CUST073657,2019-01-01,12:14:00,Current,IMPS,11668.58,Debit,32088.39,Investment,Telangana,524,0,None,0.0,Success,ATM,Verified,0,12,2019-01-01 12:14:00,2019,1,False,False,False
+TXN000000206,CUST039385,2019-01-01,10:34:00,Salary,UPI,373.47,Credit,79365.64,Peer Transfer,UP,578,1,Home,19448.97,Success,ATM,Verified,0,10,2019-01-01 10:34:00,2019,1,False,False,False
+TXN000000207,CUST047255,2019-01-01,09:58:00,Savings,POS,682.51,Debit,57259.66,Retail,UP,723,0,None,0.0,Success,POS_Terminal,Verified,0,9,2019-01-01 09:58:00,2019,1,False,False,False
+TXN000000208,CUST021919,2019-01-01,13:06:00,Salary,POS,1266.1,Debit,50767.38,Food & Dining,Tamil Nadu,798,0,None,0.0,Success,Mobile_App,Verified,0,13,2019-01-01 13:06:00,2019,1,False,False,False
+TXN000000209,CUST060714,2019-01-01,09:33:00,Savings,Net_Banking,23630.22,Credit,23567.3,Retail,Rajasthan,640,0,None,0.0,Success,Web,Pending,0,9,2019-01-01 09:33:00,2019,1,False,False,False
+TXN000000210,CUST030307,2019-01-01,00:54:00,Savings,ATM_Withdrawal,2000.0,Debit,363664.9,Peer Transfer,Karnataka,612,1,Personal,8241.04,Success,API,Verified,0,0,2019-01-01 00:54:00,2019,1,False,False,False
+TXN000000211,CUST016647,2019-01-01,05:44:00,Salary,POS,103.87,Debit,7256.97,E-Commerce,Delhi,337,0,None,0.0,Success,Branch,Verified,0,5,2019-01-01 05:44:00,2019,1,False,False,False
+TXN000000212,CUST046844,2019-01-01,19:27:00,Salary,ATM_Withdrawal,500.0,Debit,39430.45,Investment,Gujarat,456,0,None,0.0,Success,Web,Verified,0,19,2019-01-01 19:27:00,2019,1,False,False,False
+TXN000000213,CUST016372,2019-01-01,22:16:00,Current,POS,508.4,Debit,51473.05,Travel,Telangana,625,1,Personal,8070.2,Success,POS_Terminal,Verified,0,22,2019-01-01 22:16:00,2019,1,False,False,False
+TXN000000214,CUST077372,2019-01-01,12:12:00,Savings,UPI,221.92,Credit,9785.87,Food & Dining,Tamil Nadu,867,1,Personal,7798.92,Success,Branch,Verified,0,12,2019-01-01 12:12:00,2019,1,False,False,False
+TXN000000215,CUST002050,2019-01-01,06:25:00,Fixed Deposit,UPI,938.13,Credit,57971.6,Utilities,Tamil Nadu,897,0,None,0.0,Success,API,Verified,0,6,2019-01-01 06:25:00,2019,1,False,False,False
+TXN000000216,CUST031617,2019-01-01,01:52:00,Savings,UPI,3402.61,Credit,16309.42,Salary,Tamil Nadu,457,0,None,0.0,Success,ATM,Verified,0,1,2019-01-01 01:52:00,2019,1,False,False,False
+TXN000000217,CUST020933,2019-01-01,16:16:00,NRI,UPI,2284.25,Credit,16622.44,Entertainment,Gujarat,499,0,None,0.0,Success,Mobile_App,Verified,0,16,2019-01-01 16:16:00,2019,1,False,False,False
+TXN000000218,CUST020933,2019-01-01,16:16:00,NRI,UPI,2284.25,Credit,16622.44,Entertainment,Gujarat,499,0,None,0.0,Success,Mobile_App,Verified,0,16,2019-01-01 16:16:00,2019,1,False,False,False
+TXN000000219,CUST061435,2019-01-03,02:04:00,Savings,UPI,4337.59,Debit,29968.63,Government,Telangana,368,1,Business,6802.34,Success,Web,Verified,0,2,2019-01-03 02:04:00,2019,1,False,False,False
+TXN000000220,CUST038414,2019-01-03,04:21:00,Salary,Cheque,26598.44,Debit,22663.36,E-Commerce,Delhi,600,0,None,0.0,Success,Branch,Verified,0,4,2019-01-03 04:21:00,2019,1,False,False,False
+TXN000000221,CUST043017,2019-01-01,00:28:00,Current,UPI,155.45,Debit,201852.9,Travel,Gujarat,783,1,Auto,2617.45,Failed,API,Verified,0,0,2019-01-01 00:28:00,2019,1,False,False,False
+TXN000000222,CUST007401,2019-01-03,06:23:00,Current,POS,434.48,Debit,165522.43,Salary,Tamil Nadu,715,0,None,0.0,Reversed,Mobile_App,Verified,0,6,2019-01-03 06:23:00,2019,1,False,False,False
+TXN000000223,CUST042643,2019-01-01,07:19:00,Fixed Deposit,Credit_Card,1793.64,Debit,65623.35,Utilities,Karnataka,791,0,None,0.0,Success,Mobile_App,Verified,0,7,2019-01-01 07:19:00,2019,1,False,False,False
+TXN000000224,CUST015152,2019-01-01,02:03:00,Current,IMPS,5099.17,Debit,52876.27,E-Commerce,Maharashtra,538,0,None,0.0,Success,Mobile_App,Verified,0,2,2019-01-01 02:03:00,2019,1,False,False,False
+TXN000000225,CUST051408,2019-01-03,02:19:00,Current,Net_Banking,7253.47,Debit,180204.88,Retail,Delhi,496,0,None,0.0,Success,Mobile_App,Verified,0,2,2019-01-03 02:19:00,2019,1,False,False,False
+TXN000000226,CUST066691,2019-01-03,07:45:00,Current,IMPS,7841.44,Credit,65294.98,E-Commerce,Gujarat,553,1,Auto,2054.81,Success,POS_Terminal,Verified,0,7,2019-01-03 07:45:00,2019,1,False,False,False
+TXN000000227,CUST004500,2019-01-03,14:54:00,Salary,UPI,113.72,Credit,1169.96,Government,Delhi,498,1,Personal,4934.48,Success,Mobile_App,Verified,0,14,2019-01-03 14:54:00,2019,1,False,False,False
+TXN000000228,CUST006296,2019-01-01,22:21:00,Current,POS,2171.93,Debit,85228.28,Utilities,Maharashtra,333,0,None,0.0,Success,Web,Verified,0,22,2019-01-01 22:21:00,2019,1,False,False,False
+TXN000000229,CUST059041,2019-01-03,14:29:00,Salary,Auto_Debit,891.89,Debit,43049.42,Healthcare,Delhi,848,1,Education,7472.37,Success,POS_Terminal,Verified,0,14,2019-01-03 14:29:00,2019,1,False,False,False
+TXN000000230,CUST011024,2019-01-03,05:10:00,Savings,NEFT,6611.56,Credit,213219.67,Travel,Delhi,373,1,Auto,16609.08,Failed,ATM,Pending,0,5,2019-01-03 05:10:00,2019,1,False,False,False
+TXN000000231,CUST029300,2019-01-01,13:56:00,Current,ATM_Withdrawal,1000.0,Debit,38464.76,Insurance,Telangana,568,1,Personal,24316.96,Success,POS_Terminal,Verified,0,13,2019-01-01 13:56:00,2019,1,False,False,False
+TXN000000232,CUST012875,2019-01-03,08:28:00,Current,Auto_Debit,2857.0,Debit,15312.62,E-Commerce,Maharashtra,571,0,None,0.0,Success,Branch,Expired,0,8,2019-01-03 08:28:00,2019,1,False,False,False
+TXN000000233,CUST032712,2019-01-01,18:29:00,Salary,Cheque,84908.09,Credit,260356.29,Investment,Punjab,495,0,None,0.0,Success,Web,Verified,0,18,2019-01-01 18:29:00,2019,1,False,False,False
+TXN000000234,CUST029704,2019-01-03,15:22:00,Current,UPI,1303.95,Debit,26605.85,Utilities,Tamil Nadu,550,1,Personal,4576.85,Success,API,Verified,0,15,2019-01-03 15:22:00,2019,1,False,False,False
+TXN000000235,CUST009338,2019-01-03,06:01:00,Salary,Cheque,119434.45,Credit,30468.47,E-Commerce,Tamil Nadu,355,0,None,0.0,Success,ATM,Verified,0,6,2019-01-03 06:01:00,2019,1,False,False,False
+TXN000000236,CUST046428,2019-01-03,20:57:00,Savings,IMPS,1347.32,Debit,20908.31,Education,Punjab,688,0,None,0.0,Success,Mobile_App,Verified,0,20,2019-01-03 20:57:00,2019,1,False,False,False
+TXN000000237,CUST048355,2019-01-03,11:13:00,Salary,UPI,6727.15,Debit,13011.05,Peer Transfer,Gujarat,860,1,Auto,8772.66,Success,Mobile_App,Verified,0,11,2019-01-03 11:13:00,2019,1,False,False,False
+TXN000000238,CUST002558,2019-01-01,20:12:00,Savings,IMPS,530.76,Credit,137767.92,E-Commerce,Karnataka,872,0,None,0.0,Success,Mobile_App,Verified,0,20,2019-01-01 20:12:00,2019,1,False,False,False
+TXN000000239,CUST038361,2019-01-01,08:31:00,Savings,POS,3457.36,Debit,200735.46,Entertainment,Rajasthan,403,1,Home,3753.02,Success,Mobile_App,Verified,0,8,2019-01-01 08:31:00,2019,1,False,False,False
+TXN000000240,CUST002201,2019-01-01,18:58:00,Salary,UPI,55.81,Debit,25464.32,Government,UP,768,0,None,0.0,Success,Web,Verified,0,18,2019-01-01 18:58:00,2019,1,False,False,False
+TXN000000241,CUST068498,2019-01-01,00:08:00,Savings,UPI,1690.59,Debit,42126.69,Travel,Delhi,421,1,Auto,7943.28,Success,Web,Verified,0,0,2019-01-01 00:08:00,2019,1,False,False,False
+TXN000000242,CUST046976,2019-01-01,05:13:00,Savings,NEFT,55629.13,Debit,36105.98,E-Commerce,Maharashtra,357,0,None,0.0,Success,Mobile_App,Verified,0,5,2019-01-01 05:13:00,2019,1,False,False,False
+TXN000000243,CUST021358,2019-01-01,09:56:00,Salary,Net_Banking,150.11,Debit,124868.35,Government,Karnataka,724,1,Personal,4583.88,Success,API,Verified,0,9,2019-01-01 09:56:00,2019,1,False,False,False
+TXN000000244,CUST077506,2019-01-01,00:16:00,Salary,NEFT,4309.56,Credit,15125.43,Government,Gujarat,886,0,None,0.0,Success,Mobile_App,Verified,0,0,2019-01-01 00:16:00,2019,1,False,False,False
+TXN000000245,CUST002870,2019-01-01,19:36:00,Savings,UPI,458.63,Debit,7537.14,Government,Telangana,348,1,None,1470.01,Success,Mobile_App,Verified,0,19,2019-01-01 19:36:00,2019,1,True,False,True
+TXN000000246,CUST061136,2019-01-01,11:50:00,Savings,Net_Banking,11240.55,Debit,11762.29,Healthcare,Tamil Nadu,417,0,None,0.0,Success,Web,Verified,0,11,2019-01-01 11:50:00,2019,1,False,False,False
+TXN000000247,CUST050109,2019-01-01,01:26:00,Salary,UPI,957.57,Debit,72683.84,Retail,Maharashtra,779,0,None,0.0,Success,Web,Pending,0,1,2019-01-01 01:26:00,2019,1,False,False,False
+TXN000000248,CUST038468,2019-01-01,20:58:00,Salary,IMPS,1070.2,Debit,30971.96,Retail,Telangana,477,1,Business,14977.32,Success,Branch,Verified,0,20,2019-01-01 20:58:00,2019,1,False,False,False
+TXN000000249,CUST023329,2019-01-01,13:29:00,Savings,POS,360.79,Debit,4680.96,Retail,Karnataka,537,0,None,0.0,Success,Branch,Verified,0,13,2019-01-01 13:29:00,2019,1,False,False,False
+TXN000000250,CUST003988,2019-01-01,08:01:00,Current,UPI,3163.09,Debit,46735.36,Government,Tamil Nadu,352,0,None,0.0,Success,Mobile_App,Verified,0,8,2019-01-01 08:01:00,2019,1,False,False,False
+TXN000000251,CUST058872,2019-01-01,11:39:00,Current,UPI,22557.66,Debit,14277.99,E-Commerce,Karnataka,898,0,None,0.0,Success,Mobile_App,Verified,0,11,2019-01-01 11:39:00,2019,1,False,False,False
+TXN000000252,CUST022400,2019-01-01,15:49:00,Salary,POS,22201.28,Debit,42501.76,Food & Dining,Gujarat,646,1,None,8273.04,Success,ATM,Verified,0,15,2019-01-01 15:49:00,2019,1,True,False,True
+TXN000000253,CUST046215,2019-01-01,13:59:00,Savings,POS,3207.57,Debit,14274.79,Peer Transfer,Maharashtra,422,0,None,0.0,Success,POS_Terminal,Verified,0,13,2019-01-01 13:59:00,2019,1,False,False,False
+TXN000000254,CUST070272,2019-01-01,04:24:00,Savings,Auto_Debit,35544.47,Debit,11539.33,Healthcare,Delhi,434,0,None,0.0,Success,Web,Verified,0,4,2019-01-01 04:24:00,2019,1,False,False,False
+TXN000000255,CUST044065,2019-01-01,17:37:00,Current,RTGS,150847.3,Credit,56319.78,Utilities,Maharashtra,572,0,None,0.0,Success,POS_Terminal,Verified,0,17,2019-01-01 17:37:00,2019,1,False,False,False
+TXN000000256,CUST070092,2019-01-01,19:37:00,Current,Auto_Debit,866.94,Debit,88026.89,Education,Karnataka,827,0,None,0.0,Success,POS_Terminal,Verified,0,19,2019-01-01 19:37:00,2019,1,False,False,False
+TXN000000257,CUST040819,2019-01-01,10:46:00,NRI,ATM_Withdrawal,1000.0,Debit,57458.83,Entertainment,Telangana,671,1,Personal,10178.49,Success,ATM,Verified,0,10,2019-01-01 10:46:00,2019,1,False,False,False
+TXN000000258,CUST045526,2019-01-01,11:49:00,Savings,Credit_Card,12364.07,Debit,10840.51,Education,Maharashtra,846,0,None,0.0,Success,Mobile_App,Verified,0,11,2019-01-01 11:49:00,2019,1,False,False,False
+TXN000000259,CUST019831,2019-01-01,21:09:00,NRI,Net_Banking,63830.26,Credit,29733.23,E-Commerce,Delhi,779,0,None,0.0,Success,POS_Terminal,Verified,0,21,2019-01-01 21:09:00,2019,1,False,False,False
+TXN000000260,CUST017430,2019-01-01,10:30:00,Savings,UPI,229.27,Credit,261710.29,Insurance,Rajasthan,346,0,None,0.0,Success,Web,Verified,0,10,2019-01-01 10:30:00,2019,1,False,False,False
+TXN000000261,CUST006894,2019-01-01,06:45:00,Current,UPI,2777.58,Debit,50231.71,Healthcare,Telangana,396,0,None,0.0,Success,Web,Verified,0,6,2019-01-01 06:45:00,2019,1,False,False,False
+TXN000000262,CUST079910,2019-01-01,18:00:00,Savings,ATM_Withdrawal,4610.09,Credit,45383.49,Peer Transfer,Tamil Nadu,409,0,None,0.0,Success,ATM,Verified,0,18,2019-01-01 18:00:00,2019,1,False,False,False
+TXN000000263,CUST047334,2019-01-01,10:39:00,Savings,IMPS,27247.08,Debit,58773.73,Travel,Maharashtra,336,1,Home,7255.36,Success,Mobile_App,Verified,0,10,2019-01-01 10:39:00,2019,1,False,False,False
+TXN000000264,CUST003437,2019-01-01,22:39:00,Savings,UPI,381.66,Debit,338435.23,Investment,Karnataka,705,0,None,0.0,Success,Mobile_App,Verified,0,22,2019-01-01 22:39:00,2019,1,False,False,False
+TXN000000265,CUST074291,2019-01-01,13:47:00,Savings,ATM_Withdrawal,3000.0,Credit,23515.77,Fuel,UP,595,0,None,0.0,Success,ATM,Verified,0,13,2019-01-01 13:47:00,2019,1,False,False,False
+TXN000000266,CUST076214,2019-01-01,16:34:00,Savings,Net_Banking,18306.96,Debit,77935.26,Salary,Maharashtra,374,0,None,0.0,Success,POS_Terminal,Pending,0,16,2019-01-01 16:34:00,2019,1,False,False,False
+TXN000000267,CUST005896,2019-01-01,07:54:00,Fixed Deposit,ATM_Withdrawal,3000.0,Debit,30635.34,Travel,Rajasthan,536,0,None,0.0,Success,ATM,Verified,0,7,2019-01-01 07:54:00,2019,1,False,False,False
+TXN000000268,CUST019739,2019-01-01,21:42:00,NRI,UPI,105.88,Debit,673908.55,Education,UP,571,1,Home,5698.84,Success,Mobile_App,Expired,0,21,2019-01-01 21:42:00,2019,1,False,False,False
+TXN000000269,CUST030747,2019-01-01,16:06:00,Savings,NEFT,1512.3,Debit,13639.74,E-Commerce,Karnataka,410,1,Home,1264.61,Success,Web,Pending,0,16,2019-01-01 16:06:00,2019,1,False,False,False
+TXN000000270,CUST049378,2019-01-01,07:34:00,Current,RTGS,114075.95,Debit,333727.32,E-Commerce,Tamil Nadu,718,0,None,0.0,Success,Mobile_App,Pending,0,7,2019-01-01 07:34:00,2019,1,False,False,False
+TXN000000271,CUST048405,2019-01-01,04:17:00,Savings,NEFT,3788.15,Debit,75475.46,Entertainment,Maharashtra,802,0,None,0.0,Success,Mobile_App,Verified,0,4,2019-01-01 04:17:00,2019,1,False,False,False
+TXN000000272,CUST054046,2019-01-01,23:03:00,Current,Credit_Card,418.37,Credit,181097.53,Government,West Bengal,421,0,None,0.0,Success,Mobile_App,Verified,0,23,2019-01-01 23:03:00,2019,1,False,False,False
+TXN000000273,CUST039791,2019-01-01,11:56:00,Savings,ATM_Withdrawal,500.0,Debit,373566.59,Investment,Gujarat,800,0,None,0.0,Failed,Web,Verified,0,11,2019-01-01 11:56:00,2019,1,False,False,False
+TXN000000274,CUST005601,2019-01-01,12:56:00,Salary,POS,410.73,Debit,25796.05,Peer Transfer,Delhi,841,0,None,0.0,Success,Mobile_App,Verified,0,12,2019-01-01 12:56:00,2019,1,False,False,False
+TXN000000275,CUST040765,2019-01-01,07:23:00,Salary,UPI,589.33,Debit,175014.79,Retail,Maharashtra,718,1,Education,8004.03,Success,Mobile_App,Pending,0,7,2019-01-01 07:23:00,2019,1,False,False,False
+TXN000000276,CUST074544,2019-01-01,07:47:00,Savings,UPI,232.45,Credit,107643.86,E-Commerce,Telangana,757,0,None,0.0,Success,Web,Verified,0,7,2019-01-01 07:47:00,2019,1,False,False,False
+TXN000000277,CUST045715,2019-01-01,14:57:00,Savings,Cheque,189678.16,Debit,31540.75,Healthcare,Telangana,429,0,None,0.0,Success,POS_Terminal,Verified,0,14,2019-01-01 14:57:00,2019,1,False,False,False
+TXN000000278,CUST056836,2019-01-01,01:55:00,Current,UPI,113.19,Credit,4139.63,Salary,Tamil Nadu,700,0,None,0.0,Success,POS_Terminal,Verified,0,1,2019-01-01 01:55:00,2019,1,False,False,False
+TXN000000279,CUST073745,2019-01-01,20:29:00,Salary,IMPS,421.47,Debit,69041.71,Retail,Tamil Nadu,727,0,None,0.0,Failed,Branch,Verified,0,20,2019-01-01 20:29:00,2019,1,False,False,False
+TXN000000280,CUST056492,2019-01-01,08:06:00,Salary,POS,340.7,Debit,25204.15,Peer Transfer,Delhi,809,0,None,0.0,Pending,Mobile_App,Verified,0,8,2019-01-01 08:06:00,2019,1,False,False,False
+TXN000000281,CUST018590,2019-01-01,16:03:00,NRI,Cheque,12407.14,Debit,9836.87,Travel,Rajasthan,341,0,None,0.0,Success,Mobile_App,Verified,0,16,2019-01-01 16:03:00,2019,1,False,False,False
+TXN000000282,CUST047927,2019-01-03,00:27:00,Current,IMPS,563.96,Credit,6303.09,E-Commerce,UP,759,0,None,0.0,Success,Web,Verified,0,0,2019-01-03 00:27:00,2019,1,False,False,False
+TXN000000284,CUST043526,2019-01-03,16:13:00,NRI,UPI,1767.55,Credit,666575.99,Utilities,Karnataka,713,1,Personal,14465.83,Success,Mobile_App,Verified,0,16,2019-01-03 16:13:00,2019,1,False,False,False
+TXN000000285,CUST047203,2019-01-01,03:58:00,Salary,Credit_Card,1927.13,Debit,88511.79,Peer Transfer,UP,487,0,None,0.0,Success,ATM,Verified,0,3,2019-01-01 03:58:00,2019,1,False,False,False
+TXN000000286,CUST032636,2019-01-01,21:32:00,NRI,POS,13368.85,Debit,7254.32,Government,Delhi,782,0,None,0.0,Success,Mobile_App,Verified,0,21,2019-01-01 21:32:00,2019,1,False,False,False
+TXN000000287,CUST063209,2019-01-03,01:42:00,Savings,Net_Banking,117610.37,Debit,84163.12,E-Commerce,Gujarat,357,0,None,0.0,Success,Web,Verified,0,1,2019-01-03 01:42:00,2019,1,False,False,False
+TXN000000288,CUST033829,2019-01-03,22:24:00,Savings,IMPS,559.89,Credit,178426.77,Investment,Tamil Nadu,770,0,None,0.0,Success,Mobile_App,Verified,0,22,2019-01-03 22:24:00,2019,1,False,False,False
+TXN000000289,CUST018712,2019-01-01,21:22:00,Current,UPI,81.81,Credit,260744.18,Retail,Delhi,419,0,None,0.0,Success,Web,Verified,0,21,2019-01-01 21:22:00,2019,1,False,False,False
+TXN000000290,CUST003421,2019-01-01,10:59:00,Salary,IMPS,1470.29,Debit,19387.7,Healthcare,Rajasthan,442,1,Education,18169.03,Success,Web,Verified,0,10,2019-01-01 10:59:00,2019,1,False,False,False
+TXN000000291,CUST000302,2019-01-01,15:52:00,Savings,IMPS,1868.35,Debit,19078.15,Retail,Karnataka,845,0,None,0.0,Success,Mobile_App,Verified,0,15,2019-01-01 15:52:00,2019,1,False,False,False

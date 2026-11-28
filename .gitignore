@@ -1,0 +1,23 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# IDE settings
+.idea/
+
+# Sensitive credentials
+.env
+*.pem
+
+# System files
+.DS_Store
+Thumbs.db
+
+
+
+
