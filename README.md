@@ -109,4 +109,4 @@ This project demonstrates practical skills in data extraction, data cleaning, da
 
 ## Author
 
-Data Analyst Portfolio Project
+Logapriya P
